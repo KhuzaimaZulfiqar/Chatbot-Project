@@ -1,0 +1,127 @@
+[
+    {
+        "tag": "greeting",
+        "question": "Hello, Hi, Hey, Good morning, Good afternoon, Good evening",
+        "answer": "Hello! Welcome to Cypheron Technologies. I am Cypher, your virtual assistant. How can I help you today?"
+    },
+    {
+        "tag": "goodbye",
+        "question": "Bye, Goodbye, See you later, Take care, Have a good day",
+        "answer": "Thank you for chatting with Cypheron Technologies! Have a wonderful day ahead."
+    },
+    {
+        "tag": "company_about",
+        "question": "What is Cypheron Technologies? Tell me about your company. Who are you? What does your company do?",
+        "answer": "Cypheron Technologies is a cutting-edge artificial intelligence company founded in 2019 in San Francisco. We specialize in building enterprise-grade AI solutions, including Natural Language Processing (NLP) engines, Computer Vision platforms, and Predictive Analytics tools that help businesses make smarter, data-driven decisions."
+    },
+    {
+        "tag": "company_mission",
+        "question": "What is your mission? What is Cypheron's vision? What are your company goals?",
+        "answer": "Our mission at Cypheron Technologies is to democratize artificial intelligence by making powerful, ethical, and transparent AI tools accessible to businesses of every size, from ambitious startups to Fortune 500 enterprises. We believe AI should augment human potential, not replace it."
+    },
+    {
+        "tag": "company_team",
+        "question": "Who is on your team? How many employees do you have? Tell me about your founders.",
+        "answer": "Cypheron Technologies is led by CEO Dr. Elena Vasquez (ex-Google DeepMind) and CTO Marcus Chen (ex-Meta AI Research). Our team of 450+ engineers, data scientists, and AI ethicists spans offices in San Francisco, London, Dubai, Singapore, and Tokyo."
+    },
+    {
+        "tag": "product_nexus",
+        "question": "What is Cypheron Nexus? Tell me about your main product. What is your flagship product?",
+        "answer": "Cypheron Nexus is our flagship AI platform -- a unified suite that combines NLP, Computer Vision, and Predictive Analytics into one powerful dashboard. It allows enterprises to deploy custom AI models in minutes, not months, with zero-code configuration and built-in bias detection."
+    },
+    {
+        "tag": "product_sentinel",
+        "question": "What is Aegis Shield? Do you have a cybersecurity product? Tell me about your security solution.",
+        "answer": "Aegis Shield is our real-time cybersecurity threat detection system. It uses advanced anomaly detection and behavioral AI to identify and neutralize cyber threats 40x faster than traditional security tools. It currently protects over 200 million endpoints worldwide."
+    },
+    {
+        "tag": "product_echo",
+        "question": "What is Prism NLP? Do you have a chatbot product? What is your NLP engine?",
+        "answer": "Prism NLP is our proprietary Natural Language Processing engine that powers intelligent chatbots, voice assistants, and document analysis tools. It supports 95+ languages, understands context and sentiment, and achieves 97.3% accuracy on industry benchmarks."
+    },
+    {
+        "tag": "product_iris",
+        "question": "What is Spectra Vision? Do you have a computer vision product? Tell me about your image recognition tool.",
+        "answer": "Spectra Vision is our Computer Vision platform designed for industries like healthcare, manufacturing, and retail. It can analyze medical scans with 99.1% accuracy, detect defects on production lines in real-time, and power smart retail analytics."
+    },
+    {
+        "tag": "product_pricing",
+        "question": "How much do your products cost? What are your prices? What is your pricing model? Is there a free trial?",
+        "answer": "We offer flexible pricing: a Starter plan at $499/month for small teams, a Professional plan at $1,999/month for growing businesses, and a custom Enterprise plan for large-scale deployments. All plans include a 14-day free trial with full feature access. Contact sales@cypheron.io for a personalized quote."
+    },
+    {
+        "tag": "client_healthcare",
+        "question": "Do you work with hospitals? Tell me about your healthcare clients. Who uses Spectra Vision?",
+        "answer": "Yes. Our Spectra Vision platform is used by 50+ hospitals worldwide. For example, MedCore Health (Germany) reduced diagnostic errors by 35% using our AI-powered radiology assistant. Apollo Health Network (India) uses it to screen 10,000+ patients daily."
+    },
+    {
+        "tag": "client_finance",
+        "question": "Do you work with banks? Who are your finance clients? Tell me about financial sector work.",
+        "answer": "Absolutely. Global banking giant ZenithBank (UK) uses our Aegis Shield to process 2 million transactions per second with real-time fraud detection, reducing fraudulent activity by 60%. Dubai National Finance uses our Predictive Analytics suite for risk assessment."
+    },
+    {
+        "tag": "client_retail",
+        "question": "Do you work with retail companies? Any e-commerce clients? Tell me about retail solutions.",
+        "answer": "Our AI solutions power retail innovation worldwide. LuxeCart (USA), a leading e-commerce platform, boosted sales by 28% using our personalized recommendation engine. Tokyo's MegaMart chain uses Spectra Vision for smart inventory management across 300+ stores."
+    },
+    {
+        "tag": "client_government",
+        "question": "Do you work with governments? Any public sector clients? Government contracts?",
+        "answer": "We partner with government agencies across 12 countries. Singapore's Smart Nation initiative uses our urban analytics platform for traffic optimization. The European Space Agency (ESA) leverages Cypheron Nexus for satellite image analysis and climate modeling."
+    },
+    {
+        "tag": "client_global",
+        "question": "Where are your clients located? How many countries do you operate in? Global presence?",
+        "answer": "Cypheron Technologies proudly serves 500+ enterprise clients across 40+ countries on 6 continents. Our largest markets include the United States, United Kingdom, Germany, UAE, India, Singapore, Japan, and Australia."
+    },
+    {
+        "tag": "technology_stack",
+        "question": "What technologies do you use? What is your tech stack? What programming languages do you use?",
+        "answer": "Our core platform is built on Python and C++ with TensorFlow, PyTorch, and JAX for deep learning. We use Kubernetes for orchestration, Apache Kafka for real-time data streaming, and our proprietary Cypheron Runtime for low-latency edge AI deployments."
+    },
+    {
+        "tag": "ai_ethics",
+        "question": "What about AI ethics? How do you handle bias? Is your AI fair and ethical?",
+        "answer": "AI ethics is a core pillar at Cypheron. Every model we deploy undergoes rigorous bias auditing using our open-source FairLens toolkit. We publish annual Transparency Reports, and our AI Ethics Board, composed of independent researchers, reviews all high-impact deployments."
+    },
+    {
+        "tag": "careers",
+        "question": "Are you hiring? How do I apply for a job? Do you have internships? Career opportunities?",
+        "answer": "We are always looking for talented people. Visit careers.cypheron.io to explore open positions in Engineering, Research, Design, and Sales. We also run a competitive Summer AI Internship program for university students. Applications open every January."
+    },
+    {
+        "tag": "support",
+        "question": "How do I contact support? I need help with your product. Customer service? Technical support?",
+        "answer": "Our support team is here 24/7. You can reach us at support@cypheron.io, call +1-800-CYPH-AI, or use the live chat on our website. Enterprise clients get a dedicated Account Manager and priority SLA with 15-minute response times."
+    },
+    {
+        "tag": "partnerships",
+        "question": "Do you have partnerships? Who do you partner with? Technology partners? Integrations?",
+        "answer": "We have strategic partnerships with Microsoft Azure, AWS, Google Cloud, NVIDIA, and Snowflake. Our platform integrates seamlessly with Salesforce, SAP, Slack, and 100+ other enterprise tools through our open REST API and pre-built connectors."
+    },
+    {
+        "tag": "awards",
+        "question": "Have you won any awards? What recognition has Cypheron received? Industry awards?",
+        "answer": "Cypheron Technologies has been recognized as a Gartner Magic Quadrant Leader in AI Platforms (2024, 2025), won the World Economic Forum Technology Pioneer award, and was named in Forbes AI 50. Our Prism NLP engine received the ACL Best Industry Paper award in 2024."
+    },
+    {
+        "tag": "data_privacy",
+        "question": "How do you handle data privacy? Is my data safe? GDPR compliance? Data security?",
+        "answer": "Data privacy is paramount. We are fully GDPR, CCPA, and SOC 2 Type II compliant. All data is encrypted at rest (AES-256) and in transit (TLS 1.3). We offer on-premise deployment options for clients with strict data sovereignty requirements. We never sell or share client data."
+    },
+    {
+        "tag": "demo",
+        "question": "Can I get a demo? How do I see your products in action? Product demonstration? Schedule a demo?",
+        "answer": "We would love to show you Cypheron in action. You can book a personalized 30-minute demo at demo.cypheron.io, or try our interactive self-guided demo instantly with no sign-up required. Our solutions engineers will tailor the demo to your industry and use case."
+    },
+    {
+        "tag": "thanks",
+        "question": "Thank you, Thanks, Thanks a lot, I appreciate it, That was helpful",
+        "answer": "You are very welcome! I am glad I could help. If you have any more questions about Cypheron Technologies, feel free to ask anytime."
+    },
+    {
+        "tag": "bot_identity",
+        "question": "What are you? Who are you? Are you a real person? Are you an AI?",
+        "answer": "I am Cypher, the AI-powered virtual assistant for Cypheron Technologies. I am built using Natural Language Processing and Machine Learning to help answer your questions about our company, products, and services. Think of me as your friendly AI concierge."
+    }
+]

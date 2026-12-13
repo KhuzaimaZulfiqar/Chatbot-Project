@@ -1,6 +1,6 @@
 # Cypheron Technologies -- FAQ Chatbot
 
-> **CodeAlpha Internship Project** -- An intelligent FAQ chatbot built with Python, NLP, and Machine Learning that can learn new answers in real-time.
+An intelligent FAQ chatbot built with Python, NLP, and Machine Learning that can learn new answers in real-time.
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.35+-red?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -127,12 +127,12 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## Author
 
-**Your Name** -- CodeAlpha AI Internship  
-Email: your.email@example.com  
-[LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+**Your Name** Khuzaima zulfiqar  
+Email: khuzaimazulfiqar12@gmail.com  
+[LinkedIn](https://linkedin.com/in/Khuzaimazulfiqar)
 
 ---
 
 <p align="center">
-  Built for the CodeAlpha Internship Program
+ 
 </p>
